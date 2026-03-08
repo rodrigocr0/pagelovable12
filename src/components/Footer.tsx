@@ -7,7 +7,7 @@ export function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-4 gap-8 mb-8">
           {/* Brand */}
           <div className="md:col-span-2">
-            <h3 className="font-display text-2xl font-bold text-gold mb-4">
+            <h3 className="font-display text-2xl font-bold text-green mb-4">
               Dr. Sorriso
             </h3>
             <p className="text-muted-foreground max-w-sm">
@@ -23,7 +23,7 @@ export function Footer() {
               <li>
                 <a
                   href="#inicio"
-                  className="text-muted-foreground hover:text-gold transition-colors"
+                  className="text-muted-foreground hover:text-green transition-colors"
                 >
                   Início
                 </a>
@@ -31,7 +31,7 @@ export function Footer() {
               <li>
                 <a
                   href="#transformacoes"
-                  className="text-muted-foreground hover:text-gold transition-colors"
+                  className="text-muted-foreground hover:text-green transition-colors"
                 >
                   Transformações
                 </a>
@@ -39,7 +39,7 @@ export function Footer() {
               <li>
                 <a
                   href="#sobre"
-                  className="text-muted-foreground hover:text-gold transition-colors"
+                  className="text-muted-foreground hover:text-green transition-colors"
                 >
                   Sobre
                 </a>
@@ -47,7 +47,7 @@ export function Footer() {
               <li>
                 <a
                   href="#tratamento"
-                  className="text-muted-foreground hover:text-gold transition-colors"
+                  className="text-muted-foreground hover:text-green transition-colors"
                 >
                   Tratamento
                 </a>
@@ -55,7 +55,7 @@ export function Footer() {
               <li>
                 <a
                   href="#contato"
-                  className="text-muted-foreground hover:text-gold transition-colors"
+                  className="text-muted-foreground hover:text-green transition-colors"
                 >
                   Contato
                 </a>
@@ -69,19 +69,19 @@ export function Footer() {
             <div className="flex gap-4">
               <a
                 href="#"
-                className="w-10 h-10 rounded-lg bg-secondary flex items-center justify-center text-muted-foreground hover:bg-gold hover:text-primary-foreground transition-all duration-300"
+                className="w-10 h-10 rounded-lg bg-secondary flex items-center justify-center text-muted-foreground hover:bg-green hover:text-primary-foreground transition-all duration-300"
               >
                 <Instagram className="w-5 h-5" />
               </a>
               <a
                 href="#"
-                className="w-10 h-10 rounded-lg bg-secondary flex items-center justify-center text-muted-foreground hover:bg-gold hover:text-primary-foreground transition-all duration-300"
+                className="w-10 h-10 rounded-lg bg-secondary flex items-center justify-center text-muted-foreground hover:bg-green hover:text-primary-foreground transition-all duration-300"
               >
                 <Facebook className="w-5 h-5" />
               </a>
               <a
                 href="#"
-                className="w-10 h-10 rounded-lg bg-secondary flex items-center justify-center text-muted-foreground hover:bg-gold hover:text-primary-foreground transition-all duration-300"
+                className="w-10 h-10 rounded-lg bg-secondary flex items-center justify-center text-muted-foreground hover:bg-green hover:text-primary-foreground transition-all duration-300"
               >
                 <Youtube className="w-5 h-5" />
               </a>

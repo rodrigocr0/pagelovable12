@@ -15,12 +15,12 @@ export function Contact() {
           transition={{ duration: 0.6 }}
           className="text-center mb-16"
         >
-          <span className="text-gold text-sm font-medium tracking-widest uppercase">
+          <span className="text-green text-sm font-medium tracking-widest uppercase">
             Contato
           </span>
           <h2 className="font-display text-4xl md:text-5xl font-bold text-foreground mt-2 mb-4">
             Entre em{" "}
-            <span className="text-gradient-gold">Contato</span>
+            <span className="text-gradient-green">Contato</span>
           </h2>
           <p className="text-muted-foreground max-w-2xl mx-auto">
             Agende sua avaliação gratuita e dê o primeiro passo para transformar
@@ -38,8 +38,8 @@ export function Contact() {
             className="space-y-8"
           >
             <div className="flex items-start gap-4">
-              <div className="w-12 h-12 rounded-lg bg-gold/10 flex items-center justify-center flex-shrink-0">
-                <Phone className="w-5 h-5 text-gold" />
+              <div className="w-12 h-12 rounded-lg bg-green/10 flex items-center justify-center flex-shrink-0">
+                <Phone className="w-5 h-5 text-green" />
               </div>
               <div>
                 <h3 className="font-semibold text-foreground mb-1">Telefone</h3>
@@ -49,8 +49,8 @@ export function Contact() {
             </div>
 
             <div className="flex items-start gap-4">
-              <div className="w-12 h-12 rounded-lg bg-gold/10 flex items-center justify-center flex-shrink-0">
-                <Mail className="w-5 h-5 text-gold" />
+              <div className="w-12 h-12 rounded-lg bg-green/10 flex items-center justify-center flex-shrink-0">
+                <Mail className="w-5 h-5 text-green" />
               </div>
               <div>
                 <h3 className="font-semibold text-foreground mb-1">E-mail</h3>
@@ -59,8 +59,8 @@ export function Contact() {
             </div>
 
             <div className="flex items-start gap-4">
-              <div className="w-12 h-12 rounded-lg bg-gold/10 flex items-center justify-center flex-shrink-0">
-                <MapPin className="w-5 h-5 text-gold" />
+              <div className="w-12 h-12 rounded-lg bg-green/10 flex items-center justify-center flex-shrink-0">
+                <MapPin className="w-5 h-5 text-green" />
               </div>
               <div>
                 <h3 className="font-semibold text-foreground mb-1">Endereço</h3>
@@ -94,7 +94,7 @@ export function Contact() {
                   </label>
                   <Input
                     placeholder="Seu nome"
-                    className="bg-background/50 border-border focus:border-gold"
+                    className="bg-background/50 border-border focus:border-green"
                   />
                 </div>
                 <div>
@@ -103,7 +103,7 @@ export function Contact() {
                   </label>
                   <Input
                     placeholder="(00) 00000-0000"
-                    className="bg-background/50 border-border focus:border-gold"
+                    className="bg-background/50 border-border focus:border-green"
                   />
                 </div>
               </div>
@@ -115,7 +115,7 @@ export function Contact() {
                 <Input
                   type="email"
                   placeholder="seu@email.com"
-                  className="bg-background/50 border-border focus:border-gold"
+                  className="bg-background/50 border-border focus:border-green"
                 />
               </div>
 
@@ -126,11 +126,11 @@ export function Contact() {
                 <Textarea
                   placeholder="Conte-nos sobre o que você precisa..."
                   rows={4}
-                  className="bg-background/50 border-border focus:border-gold resize-none"
+                  className="bg-background/50 border-border focus:border-green resize-none"
                 />
               </div>
 
-              <Button variant="gold" size="xl" className="w-full">
+              <Button variant="green" size="xl" className="w-full">
                 Enviar Mensagem
               </Button>
             </form>

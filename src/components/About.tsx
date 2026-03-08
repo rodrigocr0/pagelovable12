@@ -23,8 +23,8 @@ export function About() {
               <div className="absolute inset-0 bg-gradient-to-t from-background/50 to-transparent" />
             </div>
             {/* Decorative elements */}
-            <div className="absolute -bottom-6 -right-6 w-32 h-32 border-2 border-gold rounded-2xl -z-10" />
-            <div className="absolute -top-6 -left-6 w-24 h-24 bg-gold/10 rounded-2xl -z-10" />
+            <div className="absolute -bottom-6 -right-6 w-32 h-32 border-2 border-green rounded-2xl -z-10" />
+            <div className="absolute -top-6 -left-6 w-24 h-24 bg-green/10 rounded-2xl -z-10" />
           </motion.div>
 
           {/* Content */}
@@ -34,12 +34,12 @@ export function About() {
             viewport={{ once: true }}
             transition={{ duration: 0.6 }}
           >
-            <span className="text-gold text-sm font-medium tracking-widest uppercase">
+            <span className="text-green text-sm font-medium tracking-widest uppercase">
               Sobre o Especialista
             </span>
             <h2 className="font-display text-4xl md:text-5xl font-bold text-foreground mt-2 mb-6">
               Dr. Ricardo{" "}
-              <span className="text-gradient-gold">Sorriso</span>
+              <span className="text-gradient-green">Sorriso</span>
             </h2>
 
             <div className="space-y-4 text-foreground/80">
@@ -64,11 +64,11 @@ export function About() {
             {/* Credentials */}
             <div className="mt-8 grid grid-cols-2 gap-4">
               <div className="glass-card rounded-lg p-4">
-                <p className="text-gold font-bold text-2xl">CRO-SP</p>
+                <p className="text-green font-bold text-2xl">CRO-SP</p>
                 <p className="text-sm text-muted-foreground">123456</p>
               </div>
               <div className="glass-card rounded-lg p-4">
-                <p className="text-gold font-bold text-2xl">USP</p>
+                <p className="text-green font-bold text-2xl">USP</p>
                 <p className="text-sm text-muted-foreground">Especialização</p>
               </div>
             </div>

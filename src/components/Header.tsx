@@ -22,7 +22,7 @@ export function Header() {
       className="fixed top-0 left-0 right-0 z-50 glass-card"
     >
       <nav className="container mx-auto px-4 py-4 flex items-center justify-between">
-        <a href="#inicio" className="font-display text-2xl font-bold text-gold">
+        <a href="#inicio" className="font-display text-2xl font-bold text-green">
           Dr. Sorriso
         </a>
 
@@ -32,7 +32,7 @@ export function Header() {
             <li key={link.name}>
               <a
                 href={link.href}
-                className="text-foreground/80 hover:text-gold transition-colors duration-300 text-sm font-medium"
+                className="text-foreground/80 hover:text-green transition-colors duration-300 text-sm font-medium"
               >
                 {link.name}
               </a>
@@ -40,7 +40,7 @@ export function Header() {
           ))}
         </ul>
 
-        <Button variant="gold" size="sm" className="hidden md:inline-flex">
+        <Button variant="green" size="sm" className="hidden md:inline-flex">
           Agende sua Avaliação
         </Button>
 
@@ -67,14 +67,14 @@ export function Header() {
                 <a
                   href={link.href}
                   onClick={() => setIsOpen(false)}
-                  className="text-foreground/80 hover:text-gold transition-colors duration-300"
+                  className="text-foreground/80 hover:text-green transition-colors duration-300"
                 >
                   {link.name}
                 </a>
               </li>
             ))}
             <li>
-              <Button variant="gold" className="w-full">
+              <Button variant="green" className="w-full">
                 Agende sua Avaliação
               </Button>
             </li>

@@ -47,12 +47,12 @@ export function Treatment() {
           transition={{ duration: 0.6 }}
           className="text-center mb-16"
         >
-          <span className="text-gold text-sm font-medium tracking-widest uppercase">
+          <span className="text-green text-sm font-medium tracking-widest uppercase">
             Processo
           </span>
           <h2 className="font-display text-4xl md:text-5xl font-bold text-foreground mt-2 mb-4">
             Como Funciona o{" "}
-            <span className="text-gradient-gold">Tratamento</span>
+            <span className="text-gradient-green">Tratamento</span>
           </h2>
           <p className="text-muted-foreground max-w-2xl mx-auto">
             Um processo simples, seguro e com resultados impressionantes. Conheça
@@ -71,8 +71,8 @@ export function Treatment() {
               transition={{ duration: 0.6, delay: index * 0.1 }}
               className="relative"
             >
-              <div className="glass-card rounded-2xl p-6 h-full hover:border-gold/30 transition-all duration-300">
-                <span className="text-gold text-5xl font-display font-bold opacity-30">
+              <div className="glass-card rounded-2xl p-6 h-full hover:border-green/30 transition-all duration-300">
+                <span className="text-green text-5xl font-display font-bold opacity-30">
                   {step.number}
                 </span>
                 <h3 className="font-display text-xl font-bold text-foreground mt-4 mb-2">
@@ -84,7 +84,7 @@ export function Treatment() {
               </div>
               {/* Connector line */}
               {index < steps.length - 1 && (
-                <div className="hidden lg:block absolute top-1/2 -right-4 w-8 h-0.5 bg-gold/30" />
+                <div className="hidden lg:block absolute top-1/2 -right-4 w-8 h-0.5 bg-green/30" />
               )}
             </motion.div>
           ))}
@@ -102,7 +102,7 @@ export function Treatment() {
             <div>
               <h3 className="font-display text-3xl font-bold text-foreground mb-6">
                 Por Que Escolher{" "}
-                <span className="text-gradient-gold">Nossa Clínica?</span>
+                <span className="text-gradient-green">Nossa Clínica?</span>
               </h3>
               <ul className="space-y-4">
                 {benefits.map((benefit, index) => (
@@ -114,7 +114,7 @@ export function Treatment() {
                     transition={{ duration: 0.4, delay: 0.5 + index * 0.1 }}
                     className="flex items-center gap-3"
                   >
-                    <CheckCircle className="w-5 h-5 text-gold flex-shrink-0" />
+                    <CheckCircle className="w-5 h-5 text-green flex-shrink-0" />
                     <span className="text-foreground/90">{benefit}</span>
                   </motion.li>
                 ))}
@@ -124,7 +124,7 @@ export function Treatment() {
               <p className="text-muted-foreground mb-4">
                 Pronto para transformar seu sorriso?
               </p>
-              <Button variant="gold" size="xl">
+              <Button variant="green" size="xl">
                 Agendar Avaliação Gratuita
               </Button>
             </div>

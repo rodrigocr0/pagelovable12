@@ -24,7 +24,7 @@ export function Hero() {
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6 }}
-          className="inline-block text-gold text-sm md:text-base font-medium tracking-widest uppercase mb-4"
+          className="inline-block text-green text-sm md:text-base font-medium tracking-widest uppercase mb-4"
         >
           Especialista em Harmonização do Sorriso
         </motion.span>
@@ -36,7 +36,7 @@ export function Hero() {
           className="font-display text-4xl md:text-6xl lg:text-7xl font-bold text-foreground mb-6 leading-tight"
         >
           Você merece ter o sorriso que{" "}
-          <span className="text-gradient-gold">sempre sonhou</span>
+          <span className="text-gradient-green">sempre sonhou</span>
         </motion.h1>
 
         <motion.p
@@ -56,10 +56,10 @@ export function Hero() {
           transition={{ duration: 0.6, delay: 0.3 }}
           className="flex flex-col sm:flex-row gap-4 justify-center"
         >
-          <Button variant="gold" size="xl">
+          <Button variant="green" size="xl">
             Agende sua Avaliação Gratuita
           </Button>
-          <Button variant="goldOutline" size="xl">
+          <Button variant="greenOutline" size="xl">
             Ver Transformações
           </Button>
         </motion.div>
@@ -71,17 +71,17 @@ export function Hero() {
           className="mt-16 flex items-center justify-center gap-8 text-muted-foreground"
         >
           <div className="text-center">
-            <p className="text-3xl md:text-4xl font-bold text-gold">+5000</p>
+            <p className="text-3xl md:text-4xl font-bold text-green">+5000</p>
             <p className="text-sm">Sorrisos transformados</p>
           </div>
           <div className="w-px h-12 bg-border" />
           <div className="text-center">
-            <p className="text-3xl md:text-4xl font-bold text-gold">15</p>
+            <p className="text-3xl md:text-4xl font-bold text-green">15</p>
             <p className="text-sm">Anos de experiência</p>
           </div>
           <div className="w-px h-12 bg-border" />
           <div className="text-center">
-            <p className="text-3xl md:text-4xl font-bold text-gold">98%</p>
+            <p className="text-3xl md:text-4xl font-bold text-green">98%</p>
             <p className="text-sm">Satisfação</p>
           </div>
         </motion.div>
@@ -97,9 +97,9 @@ export function Hero() {
         <motion.div
           animate={{ y: [0, 10, 0] }}
           transition={{ duration: 1.5, repeat: Infinity }}
-          className="w-6 h-10 border-2 border-gold/50 rounded-full flex items-start justify-center p-2"
+          className="w-6 h-10 border-2 border-green/50 rounded-full flex items-start justify-center p-2"
         >
-          <div className="w-1 h-2 bg-gold rounded-full" />
+          <div className="w-1 h-2 bg-green rounded-full" />
         </motion.div>
       </motion.div>
     </section>

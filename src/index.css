@@ -37,19 +37,19 @@
     --radius: 0.5rem;
 
     /* Custom tokens */
-    --gold: 142 71% 45%;
-    --gold-light: 142 76% 55%;
-    --gold-dark: 142 76% 30%;
+    --green: 142 71% 45%;
+    --green-light: 142 76% 55%;
+    --green-dark: 142 76% 30%;
     --charcoal: 0 0% 8%;
     --charcoal-light: 0 0% 12%;
 
     /* Gradients */
-    --gradient-gold: linear-gradient(135deg, hsl(142 71% 45%) 0%, hsl(142 76% 55%) 50%, hsl(142 71% 45%) 100%);
+    --gradient-green: linear-gradient(135deg, hsl(142 71% 45%) 0%, hsl(142 76% 55%) 50%, hsl(142 71% 45%) 100%);
     --gradient-dark: linear-gradient(180deg, hsl(0 0% 4%) 0%, hsl(0 0% 8%) 100%);
     --gradient-card: linear-gradient(180deg, hsl(0 0% 8%) 0%, hsl(0 0% 6%) 100%);
 
     /* Shadows */
-    --shadow-gold: 0 4px 30px -5px hsl(142 71% 45% / 0.3);
+    --shadow-green: 0 4px 30px -5px hsl(142 71% 45% / 0.3);
     --shadow-lg: 0 25px 50px -12px hsl(0 0% 0% / 0.5);
 
     /* Fonts */
@@ -92,23 +92,23 @@
 }
 
 @layer components {
-  .text-gradient-gold {
-    background: var(--gradient-gold);
+  .text-gradient-green {
+    background: var(--gradient-green);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
     background-clip: text;
   }
 
-  .bg-gradient-gold {
-    background: var(--gradient-gold);
+  .bg-gradient-green {
+    background: var(--gradient-green);
   }
 
-  .shadow-gold {
-    box-shadow: var(--shadow-gold);
+  .shadow-green {
+    box-shadow: var(--shadow-green);
   }
 
-  .border-gold {
-    border-color: hsl(var(--gold));
+  .border-green {
+    border-color: hsl(var(--green));
   }
 
   .glass-card {

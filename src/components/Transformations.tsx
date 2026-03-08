@@ -54,12 +54,12 @@ export function Transformations() {
           transition={{ duration: 0.6 }}
           className="text-center mb-16"
         >
-          <span className="text-gold text-sm font-medium tracking-widest uppercase">
+          <span className="text-green text-sm font-medium tracking-widest uppercase">
             Resultados Reais
           </span>
           <h2 className="font-display text-4xl md:text-5xl font-bold text-foreground mt-2 mb-4">
             Veja Algumas das Nossas{" "}
-            <span className="text-gradient-gold">Transformações</span>
+            <span className="text-gradient-green">Transformações</span>
           </h2>
           <p className="text-muted-foreground max-w-2xl mx-auto">
             Cada sorriso é único e tratado com cuidado personalizado. Confira
@@ -88,11 +88,11 @@ export function Transformations() {
               </div>
               <div className="absolute inset-0 bg-gradient-to-t from-background via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
               <div className="absolute bottom-0 left-0 right-0 p-3 translate-y-full group-hover:translate-y-0 transition-transform duration-300">
-                <p className="text-gold font-semibold text-sm">{item.name}</p>
+                <p className="text-green font-semibold text-sm">{item.name}</p>
                 <p className="text-foreground/80 text-xs">{item.description}</p>
               </div>
-              {/* Gold accent border on hover */}
-              <div className="absolute inset-0 border-2 border-gold/0 group-hover:border-gold/50 rounded-xl transition-all duration-300" />
+              {/* green accent border on hover */}
+              <div className="absolute inset-0 border-2 border-green/0 group-hover:border-green/50 rounded-xl transition-all duration-300" />
             </motion.div>
           ))}
         </div>
@@ -114,8 +114,8 @@ export function Transformations() {
             <div className="absolute inset-0 bg-gradient-to-r from-background/80 via-transparent to-background/80" />
             
             {/* Before/After Slider Indicator */}
-            <div className="absolute inset-y-0 left-1/2 -translate-x-1/2 w-1 bg-gold flex items-center justify-center">
-              <div className="w-10 h-10 rounded-full bg-gold flex items-center justify-center shadow-gold">
+            <div className="absolute inset-y-0 left-1/2 -translate-x-1/2 w-1 bg-green flex items-center justify-center">
+              <div className="w-10 h-10 rounded-full bg-green flex items-center justify-center shadow-green">
                 <svg
                   className="w-5 h-5 text-primary-foreground"
                   fill="none"
@@ -141,7 +141,7 @@ export function Transformations() {
           transition={{ duration: 0.6, delay: 0.4 }}
           className="text-center mt-12"
         >
-          <Button variant="gold" size="xl">
+          <Button variant="green" size="xl">
             Ver Mais Transformações
           </Button>
         </motion.div>

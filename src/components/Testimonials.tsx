@@ -39,12 +39,12 @@ export function Testimonials() {
           transition={{ duration: 0.6 }}
           className="text-center mb-16"
         >
-          <span className="text-gold text-sm font-medium tracking-widest uppercase">
+          <span className="text-green text-sm font-medium tracking-widest uppercase">
             Depoimentos
           </span>
           <h2 className="font-display text-4xl md:text-5xl font-bold text-foreground mt-2 mb-4">
             O Que Dizem Nossos{" "}
-            <span className="text-gradient-gold">Pacientes</span>
+            <span className="text-gradient-green">Pacientes</span>
           </h2>
         </motion.div>
 
@@ -56,14 +56,14 @@ export function Testimonials() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.6, delay: index * 0.1 }}
-              className="glass-card rounded-2xl p-8 hover:border-gold/30 transition-all duration-300"
+              className="glass-card rounded-2xl p-8 hover:border-green/30 transition-all duration-300"
             >
               {/* Stars */}
               <div className="flex gap-1 mb-4">
                 {[...Array(testimonial.rating)].map((_, i) => (
                   <Star
                     key={i}
-                    className="w-5 h-5 fill-gold text-gold"
+                    className="w-5 h-5 fill-green text-green"
                   />
                 ))}
               </div>
@@ -75,7 +75,7 @@ export function Testimonials() {
 
               {/* Author */}
               <div className="flex items-center gap-4">
-                <div className="w-12 h-12 rounded-full bg-gradient-gold flex items-center justify-center text-primary-foreground font-bold">
+                <div className="w-12 h-12 rounded-full bg-gradient-green flex items-center justify-center text-primary-foreground font-bold">
                   {testimonial.name.charAt(0)}
                 </div>
                 <div>

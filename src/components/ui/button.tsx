@@ -15,8 +15,8 @@ const buttonVariants = cva(
         secondary: "bg-secondary text-secondary-foreground hover:bg-secondary/80",
         ghost: "hover:bg-accent hover:text-accent-foreground",
         link: "text-primary underline-offset-4 hover:underline",
-        gold: "bg-gradient-to-r from-gold to-gold-light text-primary-foreground font-semibold shadow-lg hover:shadow-xl hover:scale-105 active:scale-100",
-        goldOutline: "border-2 border-gold text-gold hover:bg-gold hover:text-primary-foreground font-semibold",
+        green: "bg-gradient-to-r from-green to-green-light text-primary-foreground font-semibold shadow-lg hover:shadow-xl hover:scale-105 active:scale-100",
+        greenOutline: "border-2 border-green text-green hover:bg-green hover:text-primary-foreground font-semibold",
         whatsapp: "bg-[#25D366] text-background font-semibold hover:bg-[#20BD5A] shadow-lg hover:shadow-xl hover:scale-105",
       },
       size: {
